@@ -8,7 +8,7 @@ I am an aspiring **Data Analyst** with a **BBA background**, passionate about tr
 - **Spreadsheet Analysis:** Microsoft Excel (Pivot Tables, XLOOKUP, Data Cleaning)
 
 #### 📊 Featured Projects
-- **Superstore Sales & Profitability Analysis:** End-to-end analysis using Excel, SQL, and Power BI to uncover profit leaks, sub-category losses, and discount impacts.
+- **[Superstore Sales & Profitability Analysis (2014–2017)](https://github.com):** End-to-end analysis using Excel, SQL, and Power BI to uncover profit leaks, sub-category losses, and discount impacts.
 
 #### 📫 Connect with Me
 - **LinkedIn:** [linkedin.com/in/vksoni1301](https://www.linkedin.com/in/vksoni1301)
