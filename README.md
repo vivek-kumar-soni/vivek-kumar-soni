@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Vivek Kumar Soni 👋
 
-<!--
-**vivek-kumar-soni/vivek-kumar-soni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring **Data Analyst** with a **BBA background**, passionate about transforming raw data into meaningful business insights and clear visual stories.
 
-Here are some ideas to get you started:
+#### 🛠️ Skills & Tools
+- **Data Visualization:** Power BI (DAX, Power Query, Interactive Dashboards)
+- **Database & Querying:** SQL (PostgreSQL, Joins, Aggregations, Subqueries)
+- **Spreadsheet Analysis:** Microsoft Excel (Pivot Tables, XLOOKUP, Data Cleaning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📊 Featured Projects
+- **Superstore Sales & Profitability Analysis:** End-to-end analysis using Excel, SQL, and Power BI to uncover profit leaks, sub-category losses, and discount impacts.
+
+#### 📫 Connect with Me
+- **LinkedIn:** [linkedin.com/in/vksoni1301](https://www.linkedin.com/in/vksoni1301)
+- **Email:** vksoni1301@gmail.com
